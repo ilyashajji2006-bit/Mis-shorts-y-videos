@@ -14,8 +14,8 @@ Animación 3D de bloques (three.js) + voz Kokoro + sonido sintetizado. Vertical 
 9. Comprueba: duración, hoja de fotogramas, y `verificar_voz.py` (extrae antes el audio a `/tmp/f.wav`, mono, 16 kHz).
 
 ## Estilo
-- Gancho inquietante en los 2 primeros segundos, un plano nuevo cada 1,5-3 s, giro final y corte a negro.
-- Terror suave: sin sangre, sin autolesiones, sin violencia gráfica.
+- Gancho con curiosidad o risa en los 2 primeros segundos, un plano nuevo cada 1,5-3 s y un final que sorprenda.
+- Público: niños de 5 a 12 años. Lee la sección «Público infantil» antes de escribir nada.
 - Personajes, historia y sonido originales. Nada de Roblox, marcas ni personajes de otros canales.
 - Cada historia distinta de verdad: otro lugar, otros personajes, otro giro. Mira la lista de abajo.
 - Subtítulos a 2/3 de altura. Voz elegida por el dueño del canal: em_santa.
@@ -27,6 +27,17 @@ El canal usa el doblaje automático de YouTube (español -> inglés, portugués 
 - Música y efectos bajos mientras habla el narrador; los golpes fuertes, en los silencios.
 - La historia se debe entender por la imagen: ninguna pista clave escrita en español dentro de los decorados (carteles, notas, móviles). Usa símbolos o dibujos.
 - Los subtítulos en español se mantienen.
+
+## Público infantil (desde el 2026-12-26; manda sobre lo demás)
+Canal variado para niños de 5 a 12 años. Los vídeos se publican como «creado para niños» (madeForKids true).
+Rota los tipos y no repitas el del vídeo anterior (mira la tabla):
+1. Comedia: situaciones absurdas en casa, el cole o el barrio.
+2. Aventura: mapas, islas, espacio, inventos.
+3. Curiosidad real: una pregunta y su respuesta correcta, comprobada en fuentes fiables.
+4. Amistad o animales, sin sermón.
+5. Susto divertido: como mucho 1 de cada 4 vídeos. Ambiente misterioso, pero el susto tiene explicación graciosa y todo acaba bien.
+Nunca: muertes, entierros, sangre, armas, secuestros, extraños que persiguen o vigilan a niños, monstruos que ganan, finales sin resolver, insultos, retos peligrosos que un niño pueda copiar, marcas ni compras, ni pedir datos o comentarios.
+Imagen: colores vivos y escenas de día casi siempre; caras alegres; sin destellos rápidos ni gritos fuertes. Música alegre (sintetizada). La primera historia (mi-vecino-cava-de-noche) sirve de ejemplo técnico, NO de tono.
 
 ## Historias hechas
 | Fecha | Archivo | Lugar | Giro |
