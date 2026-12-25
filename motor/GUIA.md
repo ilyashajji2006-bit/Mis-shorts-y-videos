@@ -20,6 +20,14 @@ Animación 3D de bloques (three.js) + voz Kokoro + sonido sintetizado. Vertical 
 - Cada historia distinta de verdad: otro lugar, otros personajes, otro giro. Mira la lista de abajo.
 - Subtítulos a 2/3 de altura. Voz elegida por el dueño del canal: em_santa.
 
+## Preparado para doblaje automático de YouTube (desde el 2026-12-26)
+El canal usa el doblaje automático de YouTube (español -> inglés, portugués y árabe). Para que salga bien:
+- Frases cortas y completas, vocabulario internacional. Sin juegos de palabras, rimas ni expresiones locales que no se puedan traducir.
+- Ritmo tranquilo: `speed` entre 0.85 y 1.0 y `gap` de al menos 0.35 entre frases, porque en otros idiomas pueden durar más.
+- Música y efectos bajos mientras habla el narrador; los golpes fuertes, en los silencios.
+- La historia se debe entender por la imagen: ninguna pista clave escrita en español dentro de los decorados (carteles, notas, móviles). Usa símbolos o dibujos.
+- Los subtítulos en español se mantienen.
+
 ## Historias hechas
 | Fecha | Archivo | Lugar | Giro |
 |---|---|---|---|
