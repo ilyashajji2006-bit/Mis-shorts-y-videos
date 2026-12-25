@@ -1,0 +1,26 @@
+# Cómo se hace un Short
+
+Animación 3D de bloques (three.js) + voz Kokoro + sonido sintetizado. Vertical 1080x1920, 30 fps, 28-40 s.
+
+## Pasos (dentro de `motor/`)
+1. `bash preparar.sh`
+2. Escribe la historia nueva en `historia.json`: 9-12 frases cortas. `rojas` = palabras destacadas; `personaje: true` = frase de otro personaje.
+3. `python3 voz.py` crea `voz.wav` y `tl.json` con los tiempos reales.
+4. Reescribe en `scene.js` los decorados y la lista `shots` para la historia nueva. Inicio de cada plano SIEMPRE relativo a la voz: `s(i)` = inicio de la frase i, `e(i)` = final. Los números fijos que quedan (1.62, 4.75, 7.3, 14.95, 18.05, 20.45) son de la primera historia: no reutilizarlos.
+5. Reescribe los efectos de `audio.py` igual, relativos a `L[i]['s']` y `L[i]['e']`.
+6. `python3 -m http.server 8123 &` (desde `motor/`), y `python3 render.py test 1.0,3.5,...` con un instante por plano. MIRA las imágenes de `st/` y corrige encuadres, caras tapadas y quemadas.
+7. `python3 render.py full 0,1,2,...` con todos los planos. Reparte en dos procesos (pares e impares); unos 5 minutos.
+8. `python3 audio.py` y `bash montar.sh ../nombre-corto.mp4`
+9. Comprueba: duración, hoja de fotogramas, y `verificar_voz.py` (extrae antes el audio a `/tmp/f.wav`, mono, 16 kHz).
+
+## Estilo
+- Gancho inquietante en los 2 primeros segundos, un plano nuevo cada 1,5-3 s, giro final y corte a negro.
+- Terror suave: sin sangre, sin autolesiones, sin violencia gráfica.
+- Personajes, historia y sonido originales. Nada de Roblox, marcas ni personajes de otros canales.
+- Cada historia distinta de verdad: otro lugar, otros personajes, otro giro. Mira la lista de abajo.
+- Subtítulos a 2/3 de altura. Voz elegida por el dueño del canal: em_santa.
+
+## Historias hechas
+| Fecha | Archivo | Lugar | Giro |
+|---|---|---|---|
+| 2026-12-25 | mi-vecino-cava-de-noche.mp4 | Barrio, sótano, dormitorio | El narrador era el monstruo |

@@ -1,0 +1,11 @@
+node_modules
+k
+asr
+st/
+sc/
+*.wav
+l.txt
+m.jpg
+tl.json
+__pycache__/
+package*.json

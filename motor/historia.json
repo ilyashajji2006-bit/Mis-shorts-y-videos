@@ -1,0 +1,13 @@
+{"titulo":"mi-vecino-cava-de-noche","rojas":["ventana","madrugada","cavando","seguí","sótano","fotos","salía","rojos","Corrí","detrás","salvo","gritó","enterré","tú!","espejo"],
+"lineas":[
+{"text":"Nunca mires por la ventana a las tres de la madrugada.","gap":0.25},
+{"text":"Mi vecino llevaba tres noches cavando en su jardín.","gap":0.3},
+{"text":"Así que anoche, lo seguí.","gap":0.45},
+{"text":"En su sótano había una pared llena de fotos.","gap":0.25},
+{"text":"Y en todas, salía yo.","speed":0.9,"gap":0.5},
+{"text":"De pronto, se fue la luz. Y vi dos ojos rojos.","speed":0.9,"gap":0.55},
+{"text":"¡Corrí! ¡Y él corrió detrás de mí!","gap":0.35},
+{"text":"Cerré la puerta. Estaba a salvo.","gap":0.4},
+{"text":"Pero desde la calle, me gritó:","gap":0.15},
+{"text":"¡Chico! ¡Lo que enterré en el jardín, eras tú!","personaje":true,"speed":0.9,"gap":0.5},
+{"text":"Entonces, me miré en el espejo.","speed":0.88,"gap":2.3}]}
