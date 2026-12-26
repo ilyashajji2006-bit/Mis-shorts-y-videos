@@ -8,10 +8,6 @@ def add(x,at,g=1):
 def env(n,a,d): u=np.arange(n)/SR;return np.minimum(1,u/a)*np.exp(-u/d)
 def ns(d): return rg.standard_normal(int(d*SR))
 def tone(f,d,a=.005,dc=.3): u=np.arange(int(d*SR))/SR;return np.sin(2*np.pi*f*u)*env(len(u),a,dc)
-dr=sum(np.sin(2*np.pi*f*t+i)*(.6+.4*np.sin(2*np.pi*.07*(i+1)*t)) for i,f in enumerate([55,55.4,82.4,87.3,110.6]))/5
-m+=.16*dr+.05*filt(rg.standard_normal(N),[200,700],'bandpass')*(.6+.4*np.sin(2*np.pi*.13*t))
-bell=lambda f:sum(tone(f*k,3.5,.004,1.1/j)*(.8/j) for j,k in enumerate([1,2.76,5.4],1))
-for a,f in[(.1,440),(1.62,466.2),(6.35,440),(11.15,622.3),(20.5,440),(27,466.2)]: add(bell(f),a,.07)
 def hit(at,g=.8):
     u=np.arange(int(1.6*SR))/SR;add(np.sin(2*np.pi*(38*u+30*(1-np.exp(-u*9))/9))*env(len(u),.003,.45),at,g);add(filt(ns(.5),900,'lowpass')*env(int(.5*SR),.002,.08),at,g*.4)
 def heart(a,b,bp,g=.4):
@@ -20,20 +16,60 @@ def step(at,g=.2): add(filt(ns(.12),[150,1100],'bandpass')*env(int(.12*SR),.002,
 def riser(a,d,g=.2): u=np.linspace(0,1,int(d*SR));add(filt(ns(d)[:len(u)],[500,3500],'bandpass')*u**3,a,g);p=np.cumsum(180+520*u**2)/SR;add(np.sin(2*np.pi*p)*u**3,a,g*.5)
 def sting(at,g=.22):
     u=np.arange(int(1.8*SR))/SR;x=sum(np.sign(np.sin(2*np.pi*f*u*(1+.004*np.sin(37*u))))for f in[311,330,466,494,698,740])/6;add(filt(x,3500,'lowpass')*env(len(u),.004,.5),at,g);hit(at,.8)
-for k in range(3): 
-    a=L[1]['s']-.12+.2+k/1.05
-    add(filt(ns(.3),[1200,5000],'bandpass')*env(int(.3*SR),.02,.09),a,.16);add(filt(ns(.4),[200,1500],'bandpass')*env(int(.4*SR),.05,.1),a+.45,.14)
-for a in np.arange(6.35,8.2,.39): step(a,.17)
-heart(8.2,13.2,75);hit(L[4]['s']-.15,.5)
-for a in(13.55,13.7,13.85,14.0): add(filt(ns(.06),2500,'highpass')*env(int(.06*SR),.001,.015),a,.18)
-hit(14.15,.7);heart(14.2,15.1,95,.35);sting(15.23)
-riser(16.1,.7,.25)
-for a in np.arange(16.85,19.25,.21): step(a,.28)
-for a in np.arange(16.85,19.25,60/170): add(tone(60,.2,.002,.08),a,.5);add(filt(ns(.05),6000,'highpass')*env(int(.05*SR),.001,.015),a+60/340,.08)
-hit(19.5,1.0);add(filt(ns(.3),1800,'lowpass')*env(int(.3*SR),.001,.06),19.5,.6);heart(20,27,82,.32)
-hit(L[9]['s'],.4);hit(L[9]['e']-.75,.55)
-K=L[10]['s']-.3;riser(K+.35,1.4,.16);sting(K+1.75,.26);riser(K+2.7,1.35,.3);heart(K+2,K+4,120,.4)
-c=int((K+4.05)*SR);m[c:]*=np.exp(-np.arange(N-c)/SR/.03)
+S=lambda i:L[i]['s'];E=lambda i:L[i]['e'];A=S(6)-.2;DO=S(9)-.38;FIN=E(13)+.1
+bell=lambda f,d=1.1:sum(tone(f*k,3,.003,d/j)*(.8/j) for j,k in enumerate([1,2.76,5.4],1))
+def bp(d,a,b): return filt(ns(d),[a,b],'bandpass')
+# zumbido del ascensor (se corta al abrirse la puerta)
+g=np.interp(t,[0,.3,DO-.15,DO+.05,S(12)-.15,S(12),S(13)-.3,S(13),D['dur']],[0,1,1,.12,.12,.9,.9,.25,.25])
+m+=g*(.07*np.sin(2*np.pi*98*t)+.04*np.sin(2*np.pi*147.3*t)+.035*filt(rg.standard_normal(N),[90,420],'bandpass'))
+# pulso de bajo con ritmo durante la parte ligera
+b=.25;n=0
+while b<A-.1:
+    if not S(5)-.15<=b<A:
+        f=[55,55,65.4,49][n//4%4];add(tone(f*2,.3,.004,.12)+.5*tone(f*4,.3,.003,.06),b,.15);add(filt(ns(.04),7000,'highpass')*env(int(.04*SR),.001,.012),b+.234,.06)
+    b+=.468;n+=1
+def glitch(at,d=.16,g=.13):
+    x=bp(d,900,5200)*np.sign(np.sin(2*np.pi*31*np.arange(int(d*SR))/SR));add(x,at,g)
+hit(.02,.5);add(bell(622),.05,.1)
+for a in(S(0)+1.4,S(1)-.1,S(2)+1.0,S(4)-.15,A+1.75,S(12)-.12): glitch(a)
+def door(at,g=.12): u=np.linspace(0,1,int(.7*SR));add(bp(.7,250,1600)[:len(u)]*np.sin(np.pi*u)**.6,at,g);hit(at+.62,.18)
+def ding(at,g=.16): add(bell(1046.5,.7),at,g);add(bell(784,.9),at+.16,g)
+def clatter(at,g=.5):
+    for d,k in((0,1),(.3,.5),(.42,.25)): add(bp(.09,900,6000)*env(int(.09*SR),.001,.018),at+d,g*k);add(tone(310,.1,.001,.02),at+d,g*k*.7)
+door(S(2)-.15)
+for k in range(3): step(S(2)-.05+k*.34,.2)
+clatter(S(2)+1.0+.25+.52,.16)
+F=S(3)+1.08;clatter(F+.12+.42,.75)
+# baile: ritmo electronico propio
+def pop(a,b,g):
+    q=.2336;n=0
+    while a<b-.05:
+        if n%2==0: u=np.arange(int(.3*SR))/SR;add(np.sin(2*np.pi*(48*u+14*(1-np.exp(-u*30))))*env(len(u),.002,.11),a,g*1.5)
+        else: add(filt(ns(.05),6500,'highpass')*env(int(.05*SR),.001,.02),a,g*.5)
+        if n%4==2: add(bp(.14,1200,5000)*env(int(.14*SR),.001,.045),a,g*.7)
+        f=[220,261.6,329.6,440,392,329.6,261.6,293.7][n%8];u=np.arange(int(.2*SR))/SR;add(filt(np.sign(np.sin(2*np.pi*f*u)),2600,'lowpass')*env(len(u),.004,.08),a,g*.3)
+        a+=q;n+=1
+pop(S(4)-.15,S(5)-.17,.13);pop(S(5)-.15,A,.3)
+# ascensor vacio
+c0=A+.75;add(filt(ns(.25),2500,'lowpass')*env(int(.25*SR),.001,.05),c0,.2);sting(A+1.75,.13);hit(S(7)-.1,.7)
+heart(S(7)+.5,DO-.5,100,.45)
+for k in range(12): add(tone(1400,.04,.001,.012),S(8)+.15+k*.17,.1)
+for a in(.05,.3,.62,.85): add(bp(.08,1500,7000),S(8)+1.2+a,.09)
+riser(DO-1.3,1.15,.2)
+ding(DO-.05,.26);door(DO,.16)
+for a,f in((0,523.3),(.12,659.3),(.24,784)): add(tone(f,.8,.004,.3),S(10)+.05+a,.07)
+for k in range(5): step(S(11)-.05+k*.35,.22)
+riser(S(12)-1.0,.9,.16)
+# la pantalla: carrera y golpes
+T0=S(12)-.12;sting(T0,.17)
+for k in range(5): step(T0+.05+k*.19,.35)
+for k in range(12): add(tone(95,.12,.001,.03)+.4*bp(.12,300,2000)[:int(.12*SR)]*env(int(.12*SR),.001,.02),T0+1.0+k*.143,.45)
+glitch(T0+2.35,.42,.16)
+hit(S(13)-.3,.8);heart(S(13),FIN+1.2,70,.45)
+def lampoff(at,g=.6): add(bp(.12,700,5000)*env(int(.12*SR),.001,.02),at,g*.8);hit(at,g)
+lampoff(S(13)+1.8,.4);lampoff(FIN+.3,.7);lampoff(FIN+.8,.85);lampoff(FIN+1.3,.75);sting(FIN+1.32,.17);riser(FIN+1.35,.66,.22)
+m[int((FIN+1.29)*SR):]*=.45
+c=int((FIN+2.02)*SR);m[c:]*=np.exp(-np.arange(N-c)/SR/.02);add(bell(1046.5,.5),FIN+2.1,.13)
 v,_=sf.read('voz.wav');v=v[:N]
 e=np.abs(v);w=int(.12*SR);e=np.convolve(e,np.ones(w)/w,'same');m*=1-.5*np.clip(e/.08,0,1)
 dl=lambda x,s:np.concatenate([np.zeros(int(s*SR)),x])[:N]

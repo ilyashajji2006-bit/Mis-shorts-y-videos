@@ -43,3 +43,7 @@ Imagen: colores vivos y escenas de día casi siempre; caras alegres; sin destell
 | Fecha | Archivo | Lugar | Giro |
 |---|---|---|---|
 | 2026-12-25 | mi-vecino-cava-de-noche.mp4 | Barrio, sótano, dormitorio | El narrador era el monstruo |
+
+| 2026-12-26 | la-pantalla-del-ascensor.mp4 | Ascensor, pasillo | La pantalla va 10 s por delante y se ve huyendo |
+| 2026-12-27 | la-pantalla-del-ascensor-parte-2.mp4 | Pasillo, ascensor | El monstruo no le ataca: le señala la pantalla |
+| 2026-12-28 | la-pantalla-del-ascensor-parte-3.mp4 | Ascensor, salón | La pantalla no mostraba el futuro, lo decidía |

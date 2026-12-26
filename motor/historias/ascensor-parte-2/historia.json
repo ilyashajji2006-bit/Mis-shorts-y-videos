@@ -1,0 +1,79 @@
+{
+ "titulo": "la-pantalla-del-ascensor-2",
+ "rojas": [
+  "huyendo",
+  "qué",
+  "Corrí",
+  "Grité",
+  "dedos",
+  "cerró",
+  "salvo",
+  "pantalla.",
+  "detrás",
+  "puerta.",
+  "Nueve",
+  "Ocho",
+  "Siete",
+  "Encima",
+  "tocó",
+  "Señaló",
+  "negó"
+ ],
+ "lineas": [
+  {
+   "text": "La pantalla me mostró huyendo. Y ahora sabía de qué.",
+   "speed": 1.15,
+   "gap": 0.2
+  },
+  {
+   "text": "Corrí. Grité. Justo como en la pantalla.",
+   "speed": 1.15,
+   "gap": 0.2
+  },
+  {
+   "text": "Unos dedos negros sujetaron la puerta.",
+   "speed": 1.15,
+   "gap": 0.3
+  },
+  {
+   "text": "Pero se cerró. Estaba solo. A salvo.",
+   "speed": 1.12,
+   "gap": 0.3
+  },
+  {
+   "text": "Entonces, miré la pantalla.",
+   "speed": 1.1,
+   "gap": 0.2
+  },
+  {
+   "text": "En diez segundos, él estaría detrás de mí.",
+   "speed": 1.1,
+   "gap": 0.35
+  },
+  {
+   "text": "Pero allí no había otra puerta.",
+   "speed": 1.15,
+   "gap": 0.25
+  },
+  {
+   "text": "Nueve. Ocho. Siete.",
+   "speed": 1.0,
+   "gap": 0.4
+  },
+  {
+   "text": "Y oí algo. Encima de mí.",
+   "speed": 1.05,
+   "gap": 0.9
+  },
+  {
+   "text": "Se acercó, despacio. Pero no me tocó.",
+   "speed": 1.1,
+   "gap": 0.3
+  },
+  {
+   "text": "Señaló la pantalla. Y negó con la cabeza.",
+   "speed": 1.1,
+   "gap": 2.3
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "titulo": "la-pantalla-del-ascensor-3",
+ "rojas": [
+  "avisarme",
+  "caía",
+  "cayó",
+  "bailaba",
+  "bailé",
+  "futuro",
+  "decidía",
+  "monstruo.",
+  "auriculares",
+  "desobedecí",
+  "Lancé",
+  "apagó",
+  "chico",
+  "tele",
+  "volvía",
+  "pies"
+ ],
+ "lineas": [
+  {
+   "text": "El monstruo no quería atraparme. Quería avisarme.",
+   "speed": 1.15,
+   "gap": 0.25
+  },
+  {
+   "text": "En la pantalla se me caía el móvil, y se me cayó.",
+   "speed": 1.18,
+   "gap": 0.15
+  },
+  {
+   "text": "En la pantalla bailaba, y bailé.",
+   "speed": 1.15,
+   "gap": 0.25
+  },
+  {
+   "text": "La pantalla no mostraba el futuro. Lo decidía.",
+   "speed": 1.12,
+   "gap": 0.35
+  },
+  {
+   "text": "Y ahora mostraba a otro monstruo. Con mis auriculares.",
+   "speed": 1.12,
+   "gap": 0.35
+  },
+  {
+   "text": "Así que, por primera vez, desobedecí.",
+   "speed": 1.12,
+   "gap": 0.15
+  },
+  {
+   "text": "Lancé el móvil.",
+   "speed": 1.1,
+   "gap": 0.8
+  },
+  {
+   "text": "Todo se apagó. Y la puerta se abrió.",
+   "speed": 1.15,
+   "gap": 0.2
+  },
+  {
+   "text": "Donde estaba el monstruo, ahora había un chico.",
+   "speed": 1.15,
+   "gap": 0.4
+  },
+  {
+   "text": "Llegué a casa y encendí la tele.",
+   "speed": 1.15,
+   "gap": 0.2
+  },
+  {
+   "text": "En ella, yo volvía al ascensor.",
+   "speed": 1.1,
+   "gap": 0.35
+  },
+  {
+   "text": "Y mis pies empezaron a andar.",
+   "speed": 1.08,
+   "gap": 1.7
+  }
+ ]
+}

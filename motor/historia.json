@@ -1,13 +1,91 @@
-{"titulo":"mi-vecino-cava-de-noche","rojas":["ventana","madrugada","cavando","seguí","sótano","fotos","salía","rojos","Corrí","detrás","salvo","gritó","enterré","tú!","espejo"],
-"lineas":[
-{"text":"Nunca mires por la ventana a las tres de la madrugada.","gap":0.25},
-{"text":"Mi vecino llevaba tres noches cavando en su jardín.","gap":0.3},
-{"text":"Así que anoche, lo seguí.","gap":0.45},
-{"text":"En su sótano había una pared llena de fotos.","gap":0.25},
-{"text":"Y en todas, salía yo.","speed":0.9,"gap":0.5},
-{"text":"De pronto, se fue la luz. Y vi dos ojos rojos.","speed":0.9,"gap":0.55},
-{"text":"¡Corrí! ¡Y él corrió detrás de mí!","gap":0.35},
-{"text":"Cerré la puerta. Estaba a salvo.","gap":0.4},
-{"text":"Pero desde la calle, me gritó:","gap":0.15},
-{"text":"¡Chico! ¡Lo que enterré en el jardín, eras tú!","personaje":true,"speed":0.9,"gap":0.5},
-{"text":"Entonces, me miré en el espejo.","speed":0.88,"gap":2.3}]}
+{
+ "titulo": "la-pantalla-del-ascensor",
+ "rojas": [
+  "futuro",
+  "diez",
+  "caía",
+  "cayó",
+  "bailando",
+  "bailar",
+  "vacío",
+  "mí",
+  "abrió",
+  "salía",
+  "última",
+  "corriendo",
+  "gritando",
+  "huía"
+ ],
+ "lineas": [
+  {
+   "text": "La pantalla de este ascensor muestra el futuro.",
+   "speed": 1.12,
+   "gap": 0.12
+  },
+  {
+   "text": "Justo diez segundos por delante.",
+   "speed": 1.12,
+   "gap": 0.2
+  },
+  {
+   "text": "Anoche, vi en ella cómo se me caía el móvil.",
+   "speed": 1.15,
+   "gap": 0.12
+  },
+  {
+   "text": "Diez segundos después, se me cayó.",
+   "speed": 1.15,
+   "gap": 0.35
+  },
+  {
+   "text": "Luego me vi bailando.",
+   "speed": 1.12,
+   "gap": 0.15
+  },
+  {
+   "text": "Y claro, tuve que bailar.",
+   "speed": 1.12,
+   "gap": 0.6
+  },
+  {
+   "text": "Pero entonces, la pantalla mostró el ascensor vacío.",
+   "speed": 1.12,
+   "gap": 0.15
+  },
+  {
+   "text": "Sin mí.",
+   "speed": 1.0,
+   "gap": 0.3
+  },
+  {
+   "text": "Cerré los ojos y conté hasta diez.",
+   "speed": 1.12,
+   "gap": 0.65
+  },
+  {
+   "text": "Y se abrió la puerta. Era mi planta.",
+   "speed": 1.15,
+   "gap": 0.15
+  },
+  {
+   "text": "¡Claro! Estaba vacío porque yo salía.",
+   "speed": 1.18,
+   "gap": 0.2
+  },
+  {
+   "text": "Salí riéndome. Y miré la pantalla por última vez.",
+   "speed": 1.15,
+   "gap": 0.4
+  },
+  {
+   "text": "Yo volvía a entrar, corriendo y gritando.",
+   "speed": 1.1,
+   "gap": 0.65
+  },
+  {
+   "text": "Tenía diez segundos para saber de qué huía.",
+   "speed": 1.1,
+   "gap": 2.55
+  }
+ ]
+}
