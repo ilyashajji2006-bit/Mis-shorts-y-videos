@@ -47,3 +47,4 @@ Imagen: colores vivos y escenas de día casi siempre; caras alegres; sin destell
 | 2026-12-26 | la-pantalla-del-ascensor.mp4 | Ascensor, pasillo | La pantalla va 10 s por delante y se ve huyendo |
 | 2026-12-27 | la-pantalla-del-ascensor-parte-2.mp4 | Pasillo, ascensor | El monstruo no le ataca: le señala la pantalla |
 | 2026-12-28 | la-pantalla-del-ascensor-parte-3.mp4 | Ascensor, salón | La pantalla no mostraba el futuro, lo decidía |
+| 2026-12-26 | ritmo-espacial.mp4 | Luna, Marte, Saturno, agujero negro | [Juego de ritmo] Se juega con las manos; motor en motor/ritmo |
