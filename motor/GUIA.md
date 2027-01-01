@@ -50,3 +50,4 @@ Imagen: colores vivos y escenas de día casi siempre; caras alegres; sin destell
 | 2026-12-26 | ritmo-espacial.mp4 | Luna, Marte, Saturno, agujero negro | [Juego de ritmo] Se juega con las manos; motor en motor/ritmo |
 | 2026-12-27 | ritmo-espacial-2.mp4 | Mercurio, Venus, asteroides, Júpiter | [Juego de ritmo] Episodio 2, se juega con los pies |
 | 2026-12-27 | la-isla-del-humor.mp4 | Isla, plaza, panadería, escuela | [Comedia] El tiempo depende del humor de cada uno; el sol es el de Nico; motor en motor/humor |
+| 2027-01-01 | la-uva-de-agosto.mp4 | Salón en Nochevieja, clase, pasillo, playa | [Humor absurdo] Se le cae la uva de agosto y se queda sin ese mes; lo tiene el robot aspirador, solo en la playa; motor en motor/uva |
