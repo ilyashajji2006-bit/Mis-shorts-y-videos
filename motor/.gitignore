@@ -18,3 +18,7 @@ humor/m2.jpg
 uva/k
 uva/asr
 uva/*.log
+voz-rara/k
+voz-rara/asr
+voz-rara/node_modules
+voz-rara/*.log
